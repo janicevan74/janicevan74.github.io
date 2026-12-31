@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dollhouse Scale Converter: 1:6, 1:12, 1:24 and 1:48</title>
-<meta name="description" content="Convert real sizes to dollhouse scale, see everyday furniture sizes at 1:6, 1:12 and 1:24, and learn to check a piece's scale before you buy.">
+<title>Dollhouse Scale Calculator: 1:6, 1:12, 1:24, 1:48 or Any Scale</title>
+<meta name="description" content="Free dollhouse scale calculator: type a real size in inches or cm and see it in 1:6, 1:12, 1:24, 1:48 or any scale, plus size charts for doors, tables, beds and people.">
 <link rel="canonical" href="https://miniatureneststudio.com/scale/">
 <link rel="alternate" hreflang="en" href="https://miniatureneststudio.com/scale/">
 <link rel="alternate" hreflang="es" href="https://miniatureneststudio.com/es/escala/">
@@ -15,8 +15,8 @@
 <meta property="og:site_name" content="MiniatureNestStudio">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://miniatureneststudio.com/scale/">
-<meta property="og:title" content="Dollhouse Scale Converter: 1:6, 1:12, 1:24 and 1:48">
-<meta property="og:description" content="Convert real sizes to dollhouse scale, see everyday furniture sizes at 1:6, 1:12 and 1:24, and learn to check a piece's scale before you buy.">
+<meta property="og:title" content="Dollhouse Scale Calculator: 1:6, 1:12, 1:24, 1:48 or Any Scale">
+<meta property="og:description" content="Free dollhouse scale calculator: type a real size in inches or cm and see it in 1:6, 1:12, 1:24, 1:48 or any scale, plus size charts for doors, tables, beds and people.">
 <meta property="og:image" content="https://miniatureneststudio.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=23a2d16c">
+<link rel="stylesheet" href="/assets/site.css?v=33f06abc">
 <script data-goatcounter="https://miniatureneststudio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -88,6 +88,7 @@
               <button type="button" data-scale="12" aria-pressed="true">1:12</button>
               <button type="button" data-scale="24" aria-pressed="false">1:24</button>
               <button type="button" data-scale="48" aria-pressed="false">1:48</button>
+              <label class="any-scale" for="c-any">Other 1:<input id="c-any" type="number" inputmode="decimal" min="1" step="any" placeholder="40" aria-label="Custom scale"></label>
             </div>
           </div>
         </div>
@@ -170,6 +171,25 @@
         </ul>
       </div>
     </div>
+    <div class="tbl metric-tbl">
+        <table>
+          <caption>Scale chart in centimeters</caption>
+          <thead>
+            <tr><th>Real item</th><th>1:6</th><th>1:12</th><th>1:24</th><th>1:48</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Interior door, 200 cm</td><td class="n">33.3 cm</td><td class="n">16.7 cm</td><td class="n">8.3 cm</td><td class="n">4.2 cm</td></tr>
+            <tr><td>Ceiling height, 240 cm</td><td class="n">40 cm</td><td class="n">20 cm</td><td class="n">10 cm</td><td class="n">5 cm</td></tr>
+            <tr><td>Kitchen counter, 90 cm</td><td class="n">15 cm</td><td class="n">7.5 cm</td><td class="n">3.8 cm</td><td class="n">1.9 cm</td></tr>
+            <tr><td>Dining table, 75 cm</td><td class="n">12.5 cm</td><td class="n">6.3 cm</td><td class="n">3.1 cm</td><td class="n">1.6 cm</td></tr>
+            <tr><td>Chair seat, 45 cm</td><td class="n">7.5 cm</td><td class="n">3.8 cm</td><td class="n">1.9 cm</td><td class="n">0.9 cm</td></tr>
+            <tr><td>Bed, 140 × 190 cm</td><td class="n">23.3 × 31.7 cm</td><td class="n">11.7 × 15.8 cm</td><td class="n">5.8 × 7.9 cm</td><td class="n">2.9 × 4 cm</td></tr>
+            <tr><td>Adult, 170 cm</td><td class="n">28.3 cm</td><td class="n">14.2 cm</td><td class="n">7.1 cm</td><td class="n">3.5 cm</td></tr>
+            <tr><td>1 meter</td><td class="n">16.7 cm</td><td class="n">8.3 cm</td><td class="n">4.2 cm</td><td class="n">2.1 cm</td></tr>
+          </tbody>
+        </table>
+        <p class="note">To convert any size, divide the real measurement by the scale number. In 1:12, 12 cm in real life become 1 cm in miniature; in 1:6, 6 cm become 1 cm. For other scales like 1:40 or 1:200, type the number in the converter's “Other” box.</p>
+    </div>
     <div class="shop-row"><span class="shop-lab">From the shop</span><div class="shop-chips"><a class="shop-chip" href="https://www.etsy.com/listing/4580590401" target="_blank" rel="noopener">Furniture Scale Guide (1:6 to 1:48) →</a><a class="shop-chip" href="https://www.etsy.com/listing/4580324948" target="_blank" rel="noopener">Scale Conversion Cheat Sheet →</a></div></div>
 
   </div>
@@ -193,6 +213,6 @@
 </footer>
 
 
-<script src="/assets/site.js?v=9e9654cb"></script>
+<script src="/assets/site.js?v=cb2a025c"></script>
 </body>
 </html>

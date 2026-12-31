@@ -525,6 +525,11 @@ section.part > .wrap { padding-top: clamp(2rem, 5vw, 3rem); }
 .season-card .btn.solid { background: var(--mat); color: var(--on-mat); border-color: var(--mat); }
 .season-card:hover { border-color: var(--mark); }
 @media (max-width: 560px) { .season-card { grid-template-columns: 1fr; } .season-card img { width: 100%; height: 180px; } }
+.any-scale{display:inline-flex;align-items:center;gap:4px;font-size:.9em;white-space:nowrap}
+.any-scale input{width:4.5em;padding:6px 8px;border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;font:inherit}
+.metric-tbl{margin-top:28px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:600px){.metric-tbl table{font-size:.85em}.metric-tbl td,.metric-tbl th{padding-left:6px;padding-right:6px}}
+.metric-tbl p.note{font-size:.95em;margin:10px 0 0;opacity:.85}
 
 /* ---------- multi-page additions ---------- */
 .lang a { font: 600 var(--s-xs)/1 var(--f-mono); letter-spacing: .06em; text-decoration: none; color: var(--on-mat-muted); padding: .45rem .7rem; border-radius: 999px; }

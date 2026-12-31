@@ -60,7 +60,7 @@
     var mini = inches / scale, mm = mini * 25.4;
     var inLabel = lang === "es" ? "pulg" : "in";
     out.textContent = trim(mini, 2) + " " + inLabel;
-    sub.textContent = "≈ " + frac(mini) + " " + inLabel + " · " + trim(mm, mm < 10 ? 1 : 0) + " mm";
+    sub.textContent = "≈ " + frac(mini) + " " + inLabel + " · " + trim(mm / 10, mm < 100 ? 2 : 1) + " cm · " + trim(mm, mm < 10 ? 1 : 0) + " mm";
   }
   if (val) {
   val.addEventListener("input", convert);
@@ -69,8 +69,18 @@
     b.addEventListener("click", function () {
       scale = Number(b.getAttribute("data-scale"));
       document.querySelectorAll(".scales button").forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+      anyIn.value = "";
       convert();
     });
+  });
+  var anyIn = document.getElementById("c-any");
+  anyIn.addEventListener("input", function () {
+    var n = parseFloat(anyIn.value);
+    if (isFinite(n) && n > 0) {
+      scale = n;
+      document.querySelectorAll(".scales button").forEach(function (o) { o.setAttribute("aria-pressed", "false"); });
+      convert();
+    }
   });
   document.querySelectorAll(".presets button").forEach(function (b) {
     b.addEventListener("click", function () { val.value = b.getAttribute("data-v"); unit.value = b.getAttribute("data-u"); convert(); });

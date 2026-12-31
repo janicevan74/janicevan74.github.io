@@ -548,6 +548,11 @@ section.part > .wrap { padding-top: clamp(2rem, 5vw, 3rem); }
 .season-card .btn.solid { background: var(--mat); color: var(--on-mat); border-color: var(--mat); }
 .season-card:hover { border-color: var(--mark); }
 @media (max-width: 560px) { .season-card { grid-template-columns: 1fr; } .season-card img { width: 100%; height: 180px; } }
+.any-scale{display:inline-flex;align-items:center;gap:4px;font-size:.9em;white-space:nowrap}
+.any-scale input{width:4.5em;padding:6px 8px;border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;font:inherit}
+.metric-tbl{margin-top:28px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:600px){.metric-tbl table{font-size:.85em}.metric-tbl td,.metric-tbl th{padding-left:6px;padding-right:6px}}
+.metric-tbl p.note{font-size:.95em;margin:10px 0 0;opacity:.85}
 </style>
 
 </head>
@@ -837,6 +842,7 @@ section.part > .wrap { padding-top: clamp(2rem, 5vw, 3rem); }
               <button type="button" data-scale="12" aria-pressed="true">1:12</button>
               <button type="button" data-scale="24" aria-pressed="false">1:24</button>
               <button type="button" data-scale="48" aria-pressed="false">1:48</button>
+              <label class="any-scale" for="c-any"><span data-l="en">Other</span><span data-l="es">Otra</span> 1:<input id="c-any" type="number" inputmode="decimal" min="1" step="any" placeholder="40" aria-label="Custom scale"></label>
             </div>
           </div>
         </div>
@@ -918,6 +924,25 @@ section.part > .wrap { padding-top: clamp(2rem, 5vw, 3rem); }
           <li><span data-l="en"><b>Working in metric?</b> Divide the real size in millimeters by 6, 12 or 24. A 900 mm counter becomes 75 mm.</span><span data-l="es"><b>¿Trabajas en métrico?</b> Divide la medida real en milímetros entre 6, 12 o 24. Un tope de cocina de 900 mm queda en 75 mm.</span></li>
         </ul>
       </div>
+    </div>
+    <div class="tbl metric-tbl">
+        <table>
+          <caption><span data-l="en">Scale chart in centimeters</span><span data-l="es">Tabla de escalas en centímetros</span></caption>
+          <thead>
+            <tr><th><span data-l="en">Real item</span><span data-l="es">Objeto real</span></th><th>1:6</th><th>1:12</th><th>1:24</th><th>1:48</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span data-l="en">Interior door, 200 cm</span><span data-l="es">Puerta interior, 200 cm</span></td><td class="n">33.3 cm</td><td class="n">16.7 cm</td><td class="n">8.3 cm</td><td class="n">4.2 cm</td></tr>
+            <tr><td><span data-l="en">Ceiling height, 240 cm</span><span data-l="es">Altura del techo, 240 cm</span></td><td class="n">40 cm</td><td class="n">20 cm</td><td class="n">10 cm</td><td class="n">5 cm</td></tr>
+            <tr><td><span data-l="en">Kitchen counter, 90 cm</span><span data-l="es">Tope de cocina, 90 cm</span></td><td class="n">15 cm</td><td class="n">7.5 cm</td><td class="n">3.8 cm</td><td class="n">1.9 cm</td></tr>
+            <tr><td><span data-l="en">Dining table, 75 cm</span><span data-l="es">Mesa de comedor, 75 cm</span></td><td class="n">12.5 cm</td><td class="n">6.3 cm</td><td class="n">3.1 cm</td><td class="n">1.6 cm</td></tr>
+            <tr><td><span data-l="en">Chair seat, 45 cm</span><span data-l="es">Asiento de silla, 45 cm</span></td><td class="n">7.5 cm</td><td class="n">3.8 cm</td><td class="n">1.9 cm</td><td class="n">0.9 cm</td></tr>
+            <tr><td><span data-l="en">Bed, 140 × 190 cm</span><span data-l="es">Cama, 140 × 190 cm</span></td><td class="n">23.3 × 31.7 cm</td><td class="n">11.7 × 15.8 cm</td><td class="n">5.8 × 7.9 cm</td><td class="n">2.9 × 4 cm</td></tr>
+            <tr><td><span data-l="en">Adult, 170 cm</span><span data-l="es">Adulto, 170 cm</span></td><td class="n">28.3 cm</td><td class="n">14.2 cm</td><td class="n">7.1 cm</td><td class="n">3.5 cm</td></tr>
+            <tr><td><span data-l="en">1 meter</span><span data-l="es">1 metro</span></td><td class="n">16.7 cm</td><td class="n">8.3 cm</td><td class="n">4.2 cm</td><td class="n">2.1 cm</td></tr>
+          </tbody>
+        </table>
+        <p class="note"><span data-l="en">To convert any size, divide the real measurement by the scale number. In 1:12, 12 cm in real life become 1 cm in miniature; in 1:6, 6 cm become 1 cm. For other scales like 1:40 or 1:200, type the number in the converter's “Other” box.</span><span data-l="es">Para convertir cualquier medida, divide la medida real entre el número de la escala. En escala 1:12, 12 cm reales son 1 cm en miniatura; en 1:6, 6 cm son 1 cm. Para otras escalas como 1:40 o 1:200, escribe el número en la casilla “Otra” del convertidor.</span></p>
     </div>
     <div class="shop-row"><span class="shop-lab"><span data-l="en">From the shop</span><span data-l="es">En la tienda</span></span><div class="shop-chips"><a class="shop-chip" href="https://www.etsy.com/listing/4580590401" target="_blank" rel="noopener"><span data-l="en">Furniture Scale Guide (1:6 to 1:48)</span><span data-l="es">Guía de muebles a escala (1:6 a 1:48)</span> →</a><a class="shop-chip" href="https://www.etsy.com/listing/4580324948" target="_blank" rel="noopener"><span data-l="en">Scale Conversion Cheat Sheet</span><span data-l="es">Hoja rápida de conversión de escalas</span> →</a></div></div>
 
@@ -2330,7 +2355,7 @@ section.part > .wrap { padding-top: clamp(2rem, 5vw, 3rem); }
     var mini = inches / scale, mm = mini * 25.4;
     var inLabel = lang === "es" ? "pulg" : "in";
     out.textContent = trim(mini, 2) + " " + inLabel;
-    sub.textContent = "≈ " + frac(mini) + " " + inLabel + " · " + trim(mm, mm < 10 ? 1 : 0) + " mm";
+    sub.textContent = "≈ " + frac(mini) + " " + inLabel + " · " + trim(mm / 10, mm < 100 ? 2 : 1) + " cm · " + trim(mm, mm < 10 ? 1 : 0) + " mm";
   }
   val.addEventListener("input", convert);
   unit.addEventListener("change", convert);
@@ -2338,8 +2363,18 @@ section.part > .wrap { padding-top: clamp(2rem, 5vw, 3rem); }
     b.addEventListener("click", function () {
       scale = Number(b.getAttribute("data-scale"));
       document.querySelectorAll(".scales button").forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+      anyIn.value = "";
       convert();
     });
+  });
+  var anyIn = document.getElementById("c-any");
+  anyIn.addEventListener("input", function () {
+    var n = parseFloat(anyIn.value);
+    if (isFinite(n) && n > 0) {
+      scale = n;
+      document.querySelectorAll(".scales button").forEach(function (o) { o.setAttribute("aria-pressed", "false"); });
+      convert();
+    }
   });
   document.querySelectorAll(".presets button").forEach(function (b) {
     b.addEventListener("click", function () { val.value = b.getAttribute("data-v"); unit.value = b.getAttribute("data-u"); convert(); });
