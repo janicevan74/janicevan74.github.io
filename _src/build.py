@@ -36,7 +36,8 @@ BLOCKS = {
     "ruler": block("<!-- ================= SCALE RULER", "<!-- ================= GLUE GUIDE"),
     "glue": block("<!-- ================= GLUE GUIDE", "<!-- ================= FAQ"),
     "faq": block("<!-- ================= FAQ", "<!-- ================= PAPER GROCERIES"),
-    "groceries": block("<!-- ================= PAPER GROCERIES", "<!-- ================= BUILDS"),
+    "groceries": block("<!-- ================= PAPER GROCERIES", "<!-- ================= VET TUTORIAL"),
+    "vettut": block("<!-- ================= VET TUTORIAL", "<!-- ================= BUILDS"),
     "builds": block("<!-- ================= BUILDS", "<!-- ================= BOOK NOOKS"),
     "booknooks": block("<!-- ================= BOOK NOOKS", "<!-- ================= COLMADO BUILD"),
     "colmado": block("<!-- ================= COLMADO BUILD", "<!-- ================= NAVIDAD"),
@@ -174,6 +175,11 @@ PAGES = [  # key, en path, es path, blocks, nav en, nav es, title en, title es, 
      "Step-by-step photos for making dollhouse groceries from printables: folded boxes, cans rolled on a dowel, bottle shelf strips, produce crates, a paper bag and a wooden counter.",
      "Fotos paso a paso para hacer compra de casa de muñecas con imprimibles: cajas dobladas, latas enrolladas en un palito, tiras de botellas, cajas de frutas, una bolsa de papel y un mostrador.",
      "Boxes, cans, bottles and crates, step by step", "Cajas, latas, botellas y cajas de frutas, paso a paso"),
+    ("vettut", "/vet-clinic-tutorial/", "/es/tutorial-clinica-veterinaria/", ["vettut"], "Vet clinic tutorial", "Tutorial de clínica veterinaria",
+     "How to Make a 1:12 Miniature Vet Clinic: Desk, Exam Table and Bench", "Cómo hacer una clínica veterinaria en miniatura 1:12: recepción, mesa y banco",
+     "Step-by-step with real measurements: a foam board reception desk with sticker paper panels, a pedestal exam table, a waiting bench, posters, leashes and an X-ray light box.",
+     "Paso a paso con medidas reales: un escritorio de recepción de foam con stickers, una mesa de examen con pedestal, un banco de espera, afiches, correas y una caja de rayos X.",
+     "Desk, exam table and bench from foam board", "Recepción, mesa y banco de foam"),
     ("builds", "/my-builds/", "/es/mis-proyectos/", ["builds"], "My builds", "Mis proyectos",
      "My Builds: Room Boxes, Book Nooks and Models · MiniatureNestStudio", "Mis proyectos: roombox, book nooks y modelos · MiniatureNestStudio",
      "Photos of Janice's finished miniatures: the Colmado Doña Carmen room box, a 1:24 casita, book nook kits and a lit-up Titanic model.",
@@ -208,8 +214,8 @@ PAGES = [  # key, en path, es path, blocks, nav en, nav es, title en, title es, 
 P = {p[0]: p for p in PAGES}
 SECTIONS = [p for p in PAGES if p[0] != "home"]
 NAV = [P[k] for k in ("start", "scale", "printables", "roombox", "puertorico", "shop", "about")]
-TOOLS = [P[k] for k in ("which", "ruler", "glue", "groceries", "booknooks", "faq")]
-ORDER = [P[k] for k in ("start", "which", "scale", "ruler", "printables", "glue", "roombox", "puertorico", "builds", "booknooks", "colmado", "groceries", "navidad", "faq", "shop", "about")]
+TOOLS = [P[k] for k in ("which", "ruler", "glue", "groceries", "vettut", "booknooks", "faq")]
+ORDER = [P[k] for k in ("start", "which", "scale", "ruler", "printables", "glue", "roombox", "puertorico", "builds", "booknooks", "colmado", "groceries", "vettut", "navidad", "faq", "shop", "about")]
 L = {"en": 1, "es": 2}
 
 def strip_lang(html, lang):
